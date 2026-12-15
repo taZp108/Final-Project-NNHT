@@ -1,0 +1,73 @@
+
+[
+    {
+        "input": "01000-01010,01010-01100",
+        "status": "ACCEPT",
+        "purpose": "Hai khoảng nối đuôi"
+    },
+    {
+        "input": "01000-01010,01001-01011",
+        "status": "REJECT",
+        "purpose": "Hai khoảng đè một phần"
+    },
+    {
+        "input": "00000-11000",
+        "status": "ACCEPT",
+        "purpose": "Khoảng từ 0h đến 24h"
+    },
+    {
+        "input": "01010-01100,01000-01010",
+        "status": "ACCEPT",
+        "purpose": "Danh sách không được sắp xếp"
+    },
+    {
+        "input": "01000-01100,01001-01010",
+        "status": "REJECT",
+        "purpose": "Khoảng nằm lồng nhau"
+    },
+    {
+        "input": "01000-01010,01000-01010",
+        "status": "REJECT",
+        "purpose": "Hai khoảng giống hệt nhau"
+    },
+    {
+        "input": "01000-01010,01100-01110,01001-01011",
+        "status": "REJECT",
+        "purpose": "Phát hiện cặp trùng không kề nhau"
+    },
+    {
+        "input": "01000-01000",
+        "status": "REJECT",
+        "purpose": "Bằng đầu cuối"
+    },
+    {
+        "input": "01010-01000",
+        "status": "REJECT",
+        "purpose": "Thời điểm bắt đầu lớn hơn kết thúc"
+    },
+    {
+        "input": "01000-11001",
+        "status": "REJECT",
+        "purpose": "Thời điểm vượt quá 24h"
+    },
+    {
+        "input": "1000-1010",
+        "status": "REJECT",
+        "purpose": "Sai độ dài bit"
+    },
+    {
+        "input": "01000-01010,",
+        "status": "REJECT",
+        "purpose": "Dư dấu phẩy"
+    },
+    {
+        "input": "",
+        "status": "REJECT",
+        "purpose": "Input rỗng"
+    },
+    {
+        "input": "01000-11000",
+        "status": "ACCEPT",
+        "purpose": "Biên 24h hợp lệ"
+    }
+]

@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<structure>
+<type>turing</type>
+<automaton>
+<state id="0" name="B0"><x>86</x><y>1785</y><initial/></state>
+<state id="1" name="Bh1"><x>258</x><y>1785</y></state>
+<state id="2" name="Bt2"><x>430</x><y>1785</y></state>
+<state id="3" name="Bt3"><x>602</x><y>1785</y></state>
+<state id="4" name="Bt4"><x>774</x><y>1785</y></state>
+<state id="5" name="Bf1"><x>258</x><y>1912</y></state>
+<state id="6" name="Bf2"><x>430</x><y>1912</y></state>
+<state id="7" name="Bf3"><x>602</x><y>1912</y></state>
+<state id="8" name="Bf4"><x>774</x><y>1912</y></state>
+<state id="9" name="E0"><x>1117</x><y>1849</y></state>
+<state id="10" name="Eh1"><x>1289</x><y>1785</y></state>
+<state id="11" name="Et2"><x>1461</x><y>1785</y></state>
+<state id="12" name="Et3"><x>1633</x><y>1785</y></state>
+<state id="13" name="Et4"><x>1805</x><y>1785</y></state>
+<state id="14" name="Ef1"><x>1289</x><y>1912</y></state>
+<state id="15" name="Ef2"><x>1461</x><y>1912</y></state>
+<state id="16" name="Ef3"><x>1633</x><y>1912</y></state>
+<state id="17" name="Ef4"><x>1805</x><y>1912</y></state>
+<state id="18" name="Bf5"><x>945</x><y>1849</y></state>
+<state id="19" name="Ef5"><x>1977</x><y>1785</y></state>
+<state id="20" name="v0"><x>2149</x><y>1785</y></state>
+<state id="21" name="sc"><x>2320</x><y>1785</y></state>
+<state id="22" name="Pg"><x>2492</x><y>1785</y></state>
+<state id="23" name="Ps"><x>2664</x><y>1785</y></state>
+<state id="24" name="Pr"><x>2836</x><y>1785</y></state>
+<state id="25" name="Py0"><x>3008</x><y>1925</y></state>
+<state id="26" name="Pe0"><x>3180</x><y>2064</y></state>
+<state id="27" name="Py1"><x>3008</x><y>1645</y></state>
+<state id="28" name="Pe1"><x>3180</x><y>1569</y></state>
+<state id="29" name="Q1"><x>3352</x><y>2066</y></state>
+<state id="30" name="Q2"><x>3524</x><y>2067</y></state>
+<state id="31" name="Q3"><x>3695</x><y>2070</y></state>
+<state id="32" name="mk"><x>3867</x><y>2140</y></state>
+<state id="33" name="v1"><x>2492</x><y>1506</y></state>
+<state id="34" name="pi"><x>2664</x><y>1354</y></state>
+<state id="35" name="j1"><x>2836</x><y>491</y></state>
+<state id="36" name="Gg"><x>3008</x><y>491</y></state>
+<state id="37" name="Gs"><x>3180</x><y>491</y></state>
+<state id="38" name="Gr"><x>3352</x><y>491</y></state>
+<state id="39" name="Gy0"><x>3524</x><y>631</y></state>
+<state id="40" name="Ge0"><x>3695</x><y>770</y></state>
+<state id="41" name="Gy1"><x>3524</x><y>352</y></state>
+<state id="42" name="Ge1"><x>3695</x><y>339</y></state>
+<state id="43" name="U1"><x>3867</x><y>781</y></state>
+<state id="44" name="U2"><x>4039</x><y>802</y></state>
+<state id="45" name="U3"><x>4211</x><y>842</y></state>
+<state id="46" name="Hg"><x>4383</x><y>848</y></state>
+<state id="47" name="Hs"><x>4555</x><y>853</y></state>
+<state id="48" name="Hr"><x>4727</x><y>887</y></state>
+<state id="49" name="Hy0"><x>4899</x><y>1062</y></state>
+<state id="50" name="He0"><x>5070</x><y>1202</y></state>
+<state id="51" name="Hy1"><x>4899</x><y>783</y></state>
+<state id="52" name="He1"><x>5070</x><y>643</y></state>
+<state id="53" name="N1"><x>5242</x><y>567</y></state>
+<state id="54" name="N2"><x>5414</x><y>567</y></state>
+<state id="55" name="N3"><x>5586</x><y>567</y></state>
+<state id="56" name="nj"><x>5758</x><y>567</y></state>
+<state id="57" name="jn"><x>5930</x><y>567</y></state>
+<state id="58" name="rs"><x>6102</x><y>999</y></state>
+<state id="59" name="qa"><x>3008</x><y>364</y><final/></state>
+<state id="60" name="qr"><x>5242</x><y>1569</y></state>
+<transition><from>0</from><to>5</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>0</from><to>1</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>1</from><to>6</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>1</from><to>2</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>2</from><to>3</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>3</from><to>4</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>4</from><to>18</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>5</from><to>6</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>5</from><to>6</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>6</from><to>7</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>6</from><to>7</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>7</from><to>8</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>7</from><to>8</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>8</from><to>18</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>8</from><to>18</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>9</from><to>14</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>9</from><to>10</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>10</from><to>15</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>10</from><to>11</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>11</from><to>12</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>12</from><to>13</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>13</from><to>19</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>14</from><to>15</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>14</from><to>15</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>15</from><to>16</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>15</from><to>16</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>16</from><to>17</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>16</from><to>17</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>17</from><to>19</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>17</from><to>19</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>18</from><to>9</to><read>-</read><write>-</write><move>R</move></transition>
+<transition><from>19</from><to>0</to><read>,</read><write>,</write><move>R</move></transition>
+<transition><from>19</from><to>20</to><read/><write/><move>L</move></transition>
+<transition><from>20</from><to>20</to><read>0</read><write>0</write><move>L</move></transition>
+<transition><from>20</from><to>20</to><read>1</read><write>1</write><move>L</move></transition>
+<transition><from>20</from><to>20</to><read>-</read><write>-</write><move>L</move></transition>
+<transition><from>20</from><to>20</to><read>,</read><write>,</write><move>L</move></transition>
+<transition><from>20</from><to>21</to><read/><write/><move>R</move></transition>
+<transition><from>21</from><to>21</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>21</from><to>21</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>21</from><to>21</to><read>,</read><write>,</write><move>R</move></transition>
+<transition><from>21</from><to>22</to><read>-</read><write>s</write><move>R</move></transition>
+<transition><from>22</from><to>22</to><read>0</read><write>0</write><move>L</move></transition>
+<transition><from>22</from><to>22</to><read>1</read><write>1</write><move>L</move></transition>
+<transition><from>22</from><to>22</to><read>a</read><write>a</write><move>L</move></transition>
+<transition><from>22</from><to>22</to><read>b</read><write>b</write><move>L</move></transition>
+<transition><from>22</from><to>23</to><read>s</read><write>s</write><move>L</move></transition>
+<transition><from>23</from><to>23</to><read>0</read><write>0</write><move>L</move></transition>
+<transition><from>23</from><to>23</to><read>1</read><write>1</write><move>L</move></transition>
+<transition><from>23</from><to>23</to><read>a</read><write>a</write><move>L</move></transition>
+<transition><from>23</from><to>23</to><read>b</read><write>b</write><move>L</move></transition>
+<transition><from>23</from><to>24</to><read>,</read><write>,</write><move>R</move></transition>
+<transition><from>23</from><to>24</to><read/><write/><move>R</move></transition>
+<transition><from>24</from><to>24</to><read>a</read><write>a</write><move>R</move></transition>
+<transition><from>24</from><to>24</to><read>b</read><write>b</write><move>R</move></transition>
+<transition><from>24</from><to>25</to><read>0</read><write>a</write><move>R</move></transition>
+<transition><from>24</from><to>27</to><read>1</read><write>b</write><move>R</move></transition>
+<transition><from>24</from><to>60</to><read>s</read><write>s</write><move>R</move></transition>
+<transition><from>25</from><to>25</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>25</from><to>25</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>25</from><to>26</to><read>s</read><write>s</write><move>R</move></transition>
+<transition><from>26</from><to>26</to><read>a</read><write>a</write><move>R</move></transition>
+<transition><from>26</from><to>26</to><read>b</read><write>b</write><move>R</move></transition>
+<transition><from>26</from><to>22</to><read>0</read><write>a</write><move>L</move></transition>
+<transition><from>26</from><to>29</to><read>1</read><write>b</write><move>L</move></transition>
+<transition><from>27</from><to>27</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>27</from><to>27</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>27</from><to>28</to><read>s</read><write>s</write><move>R</move></transition>
+<transition><from>28</from><to>28</to><read>a</read><write>a</write><move>R</move></transition>
+<transition><from>28</from><to>28</to><read>b</read><write>b</write><move>R</move></transition>
+<transition><from>28</from><to>60</to><read>0</read><write>a</write><move>R</move></transition>
+<transition><from>28</from><to>22</to><read>1</read><write>b</write><move>L</move></transition>
+<transition><from>29</from><to>29</to><read>0</read><write>0</write><move>L</move></transition>
+<transition><from>29</from><to>29</to><read>1</read><write>1</write><move>L</move></transition>
+<transition><from>29</from><to>29</to><read>,</read><write>,</write><move>L</move></transition>
+<transition><from>29</from><to>29</to><read>a</read><write>a</write><move>L</move></transition>
+<transition><from>29</from><to>29</to><read>b</read><write>b</write><move>L</move></transition>
+<transition><from>29</from><to>29</to><read>s</read><write>s</write><move>L</move></transition>
+<transition><from>29</from><to>29</to><read>k</read><write>k</write><move>L</move></transition>
+<transition><from>29</from><to>30</to><read/><write/><move>R</move></transition>
+<transition><from>30</from><to>30</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>30</from><to>30</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>30</from><to>30</to><read>-</read><write>-</write><move>R</move></transition>
+<transition><from>30</from><to>30</to><read>,</read><write>,</write><move>R</move></transition>
+<transition><from>30</from><to>30</to><read>s</read><write>s</write><move>R</move></transition>
+<transition><from>30</from><to>30</to><read>k</read><write>k</write><move>R</move></transition>
+<transition><from>30</from><to>30</to><read>a</read><write>0</write><move>R</move></transition>
+<transition><from>30</from><to>30</to><read>b</read><write>1</write><move>R</move></transition>
+<transition><from>30</from><to>31</to><read/><write/><move>L</move></transition>
+<transition><from>31</from><to>31</to><read>0</read><write>0</write><move>L</move></transition>
+<transition><from>31</from><to>31</to><read>1</read><write>1</write><move>L</move></transition>
+<transition><from>31</from><to>31</to><read>-</read><write>-</write><move>L</move></transition>
+<transition><from>31</from><to>31</to><read>,</read><write>,</write><move>L</move></transition>
+<transition><from>31</from><to>31</to><read>s</read><write>s</write><move>L</move></transition>
+<transition><from>31</from><to>31</to><read>k</read><write>k</write><move>L</move></transition>
+<transition><from>31</from><to>32</to><read/><write/><move>R</move></transition>
+<transition><from>32</from><to>32</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>32</from><to>32</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>32</from><to>32</to><read>,</read><write>,</write><move>R</move></transition>
+<transition><from>32</from><to>32</to><read>k</read><write>k</write><move>R</move></transition>
+<transition><from>32</from><to>21</to><read>s</read><write>k</write><move>R</move></transition>
+<transition><from>21</from><to>33</to><read/><write/><move>L</move></transition>
+<transition><from>33</from><to>33</to><read>0</read><write>0</write><move>L</move></transition>
+<transition><from>33</from><to>33</to><read>1</read><write>1</write><move>L</move></transition>
+<transition><from>33</from><to>33</to><read>k</read><write>k</write><move>L</move></transition>
+<transition><from>33</from><to>33</to><read>,</read><write>,</write><move>L</move></transition>
+<transition><from>33</from><to>34</to><read/><write/><move>R</move></transition>
+<transition><from>34</from><to>34</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>34</from><to>34</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>34</from><to>34</to><read>,</read><write>,</write><move>R</move></transition>
+<transition><from>34</from><to>34</to><read>d</read><write>d</write><move>R</move></transition>
+<transition><from>34</from><to>35</to><read>k</read><write>i</write><move>R</move></transition>
+<transition><from>35</from><to>35</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>35</from><to>35</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>35</from><to>35</to><read>,</read><write>,</write><move>R</move></transition>
+<transition><from>35</from><to>36</to><read>k</read><write>j</write><move>L</move></transition>
+<transition><from>35</from><to>59</to><read/><write/><move>L</move></transition>
+<transition><from>36</from><to>36</to><read>0</read><write>0</write><move>L</move></transition>
+<transition><from>36</from><to>36</to><read>1</read><write>1</write><move>L</move></transition>
+<transition><from>36</from><to>36</to><read>,</read><write>,</write><move>L</move></transition>
+<transition><from>36</from><to>36</to><read>a</read><write>a</write><move>L</move></transition>
+<transition><from>36</from><to>36</to><read>b</read><write>b</write><move>L</move></transition>
+<transition><from>36</from><to>36</to><read>j</read><write>j</write><move>L</move></transition>
+<transition><from>36</from><to>36</to><read>t</read><write>t</write><move>L</move></transition>
+<transition><from>36</from><to>37</to><read>i</read><write>i</write><move>L</move></transition>
+<transition><from>37</from><to>37</to><read>0</read><write>0</write><move>L</move></transition>
+<transition><from>37</from><to>37</to><read>1</read><write>1</write><move>L</move></transition>
+<transition><from>37</from><to>37</to><read>a</read><write>a</write><move>L</move></transition>
+<transition><from>37</from><to>37</to><read>b</read><write>b</write><move>L</move></transition>
+<transition><from>37</from><to>38</to><read>,</read><write>,</write><move>R</move></transition>
+<transition><from>37</from><to>38</to><read/><write/><move>R</move></transition>
+<transition><from>38</from><to>38</to><read>a</read><write>a</write><move>R</move></transition>
+<transition><from>38</from><to>38</to><read>b</read><write>b</write><move>R</move></transition>
+<transition><from>38</from><to>39</to><read>0</read><write>a</write><move>R</move></transition>
+<transition><from>38</from><to>41</to><read>1</read><write>b</write><move>R</move></transition>
+<transition><from>38</from><to>53</to><read>i</read><write>i</write><move>L</move></transition>
+<transition><from>39</from><to>39</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>39</from><to>39</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>39</from><to>39</to><read>,</read><write>,</write><move>R</move></transition>
+<transition><from>39</from><to>39</to><read>t</read><write>t</write><move>R</move></transition>
+<transition><from>39</from><to>39</to><read>i</read><write>i</write><move>R</move></transition>
+<transition><from>39</from><to>40</to><read>j</read><write>j</write><move>R</move></transition>
+<transition><from>40</from><to>40</to><read>a</read><write>a</write><move>R</move></transition>
+<transition><from>40</from><to>40</to><read>b</read><write>b</write><move>R</move></transition>
+<transition><from>40</from><to>36</to><read>0</read><write>a</write><move>L</move></transition>
+<transition><from>40</from><to>43</to><read>1</read><write>b</write><move>L</move></transition>
+<transition><from>41</from><to>41</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>41</from><to>41</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>41</from><to>41</to><read>,</read><write>,</write><move>R</move></transition>
+<transition><from>41</from><to>41</to><read>t</read><write>t</write><move>R</move></transition>
+<transition><from>41</from><to>41</to><read>i</read><write>i</write><move>R</move></transition>
+<transition><from>41</from><to>42</to><read>j</read><write>j</write><move>R</move></transition>
+<transition><from>42</from><to>42</to><read>a</read><write>a</write><move>R</move></transition>
+<transition><from>42</from><to>42</to><read>b</read><write>b</write><move>R</move></transition>
+<transition><from>42</from><to>53</to><read>0</read><write>a</write><move>L</move></transition>
+<transition><from>42</from><to>36</to><read>1</read><write>b</write><move>L</move></transition>
+<transition><from>43</from><to>43</to><read>0</read><write>0</write><move>L</move></transition>
+<transition><from>43</from><to>43</to><read>1</read><write>1</write><move>L</move></transition>
+<transition><from>43</from><to>43</to><read>,</read><write>,</write><move>L</move></transition>
+<transition><from>43</from><to>43</to><read>a</read><write>a</write><move>L</move></transition>
+<transition><from>43</from><to>43</to><read>b</read><write>b</write><move>L</move></transition>
+<transition><from>43</from><to>43</to><read>i</read><write>i</write><move>L</move></transition>
+<transition><from>43</from><to>43</to><read>j</read><write>j</write><move>L</move></transition>
+<transition><from>43</from><to>43</to><read>t</read><write>t</write><move>L</move></transition>
+<transition><from>43</from><to>43</to><read>d</read><write>d</write><move>L</move></transition>
+<transition><from>43</from><to>44</to><read/><write/><move>R</move></transition>
+<transition><from>44</from><to>44</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>44</from><to>44</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>44</from><to>44</to><read>,</read><write>,</write><move>R</move></transition>
+<transition><from>44</from><to>44</to><read>k</read><write>k</write><move>R</move></transition>
+<transition><from>44</from><to>44</to><read>i</read><write>i</write><move>R</move></transition>
+<transition><from>44</from><to>44</to><read>j</read><write>j</write><move>R</move></transition>
+<transition><from>44</from><to>44</to><read>t</read><write>t</write><move>R</move></transition>
+<transition><from>44</from><to>44</to><read>d</read><write>d</write><move>R</move></transition>
+<transition><from>44</from><to>44</to><read>a</read><write>0</write><move>R</move></transition>
+<transition><from>44</from><to>44</to><read>b</read><write>1</write><move>R</move></transition>
+<transition><from>44</from><to>45</to><read/><write/><move>L</move></transition>
+<transition><from>45</from><to>45</to><read>0</read><write>0</write><move>L</move></transition>
+<transition><from>45</from><to>45</to><read>1</read><write>1</write><move>L</move></transition>
+<transition><from>45</from><to>45</to><read>,</read><write>,</write><move>L</move></transition>
+<transition><from>45</from><to>45</to><read>k</read><write>k</write><move>L</move></transition>
+<transition><from>45</from><to>45</to><read>i</read><write>i</write><move>L</move></transition>
+<transition><from>45</from><to>45</to><read>j</read><write>j</write><move>L</move></transition>
+<transition><from>45</from><to>45</to><read>t</read><write>t</write><move>L</move></transition>
+<transition><from>45</from><to>45</to><read>d</read><write>d</write><move>L</move></transition>
+<transition><from>45</from><to>46</to><read/><write/><move>R</move></transition>
+<transition><from>46</from><to>46</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>46</from><to>46</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>46</from><to>46</to><read>,</read><write>,</write><move>R</move></transition>
+<transition><from>46</from><to>46</to><read>a</read><write>a</write><move>R</move></transition>
+<transition><from>46</from><to>46</to><read>b</read><write>b</write><move>R</move></transition>
+<transition><from>46</from><to>46</to><read>i</read><write>i</write><move>R</move></transition>
+<transition><from>46</from><to>46</to><read>t</read><write>t</write><move>R</move></transition>
+<transition><from>46</from><to>46</to><read>d</read><write>d</write><move>R</move></transition>
+<transition><from>46</from><to>47</to><read>j</read><write>j</write><move>L</move></transition>
+<transition><from>47</from><to>47</to><read>0</read><write>0</write><move>L</move></transition>
+<transition><from>47</from><to>47</to><read>1</read><write>1</write><move>L</move></transition>
+<transition><from>47</from><to>47</to><read>a</read><write>a</write><move>L</move></transition>
+<transition><from>47</from><to>47</to><read>b</read><write>b</write><move>L</move></transition>
+<transition><from>47</from><to>48</to><read>,</read><write>,</write><move>R</move></transition>
+<transition><from>48</from><to>48</to><read>a</read><write>a</write><move>R</move></transition>
+<transition><from>48</from><to>48</to><read>b</read><write>b</write><move>R</move></transition>
+<transition><from>48</from><to>49</to><read>0</read><write>a</write><move>L</move></transition>
+<transition><from>48</from><to>51</to><read>1</read><write>b</write><move>L</move></transition>
+<transition><from>48</from><to>53</to><read>j</read><write>j</write><move>L</move></transition>
+<transition><from>49</from><to>49</to><read>0</read><write>0</write><move>L</move></transition>
+<transition><from>49</from><to>49</to><read>1</read><write>1</write><move>L</move></transition>
+<transition><from>49</from><to>49</to><read>,</read><write>,</write><move>L</move></transition>
+<transition><from>49</from><to>49</to><read>a</read><write>a</write><move>L</move></transition>
+<transition><from>49</from><to>49</to><read>b</read><write>b</write><move>L</move></transition>
+<transition><from>49</from><to>49</to><read>t</read><write>t</write><move>L</move></transition>
+<transition><from>49</from><to>50</to><read>i</read><write>i</write><move>R</move></transition>
+<transition><from>50</from><to>50</to><read>a</read><write>a</write><move>R</move></transition>
+<transition><from>50</from><to>50</to><read>b</read><write>b</write><move>R</move></transition>
+<transition><from>50</from><to>46</to><read>0</read><write>a</write><move>R</move></transition>
+<transition><from>50</from><to>60</to><read>1</read><write>b</write><move>R</move></transition>
+<transition><from>51</from><to>51</to><read>0</read><write>0</write><move>L</move></transition>
+<transition><from>51</from><to>51</to><read>1</read><write>1</write><move>L</move></transition>
+<transition><from>51</from><to>51</to><read>,</read><write>,</write><move>L</move></transition>
+<transition><from>51</from><to>51</to><read>a</read><write>a</write><move>L</move></transition>
+<transition><from>51</from><to>51</to><read>b</read><write>b</write><move>L</move></transition>
+<transition><from>51</from><to>51</to><read>t</read><write>t</write><move>L</move></transition>
+<transition><from>51</from><to>52</to><read>i</read><write>i</write><move>R</move></transition>
+<transition><from>52</from><to>52</to><read>a</read><write>a</write><move>R</move></transition>
+<transition><from>52</from><to>52</to><read>b</read><write>b</write><move>R</move></transition>
+<transition><from>52</from><to>53</to><read>0</read><write>a</write><move>L</move></transition>
+<transition><from>52</from><to>46</to><read>1</read><write>b</write><move>R</move></transition>
+<transition><from>53</from><to>53</to><read>0</read><write>0</write><move>L</move></transition>
+<transition><from>53</from><to>53</to><read>1</read><write>1</write><move>L</move></transition>
+<transition><from>53</from><to>53</to><read>,</read><write>,</write><move>L</move></transition>
+<transition><from>53</from><to>53</to><read>a</read><write>a</write><move>L</move></transition>
+<transition><from>53</from><to>53</to><read>b</read><write>b</write><move>L</move></transition>
+<transition><from>53</from><to>53</to><read>i</read><write>i</write><move>L</move></transition>
+<transition><from>53</from><to>53</to><read>j</read><write>j</write><move>L</move></transition>
+<transition><from>53</from><to>53</to><read>t</read><write>t</write><move>L</move></transition>
+<transition><from>53</from><to>53</to><read>d</read><write>d</write><move>L</move></transition>
+<transition><from>53</from><to>54</to><read/><write/><move>R</move></transition>
+<transition><from>54</from><to>54</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>54</from><to>54</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>54</from><to>54</to><read>,</read><write>,</write><move>R</move></transition>
+<transition><from>54</from><to>54</to><read>k</read><write>k</write><move>R</move></transition>
+<transition><from>54</from><to>54</to><read>i</read><write>i</write><move>R</move></transition>
+<transition><from>54</from><to>54</to><read>j</read><write>j</write><move>R</move></transition>
+<transition><from>54</from><to>54</to><read>t</read><write>t</write><move>R</move></transition>
+<transition><from>54</from><to>54</to><read>d</read><write>d</write><move>R</move></transition>
+<transition><from>54</from><to>54</to><read>a</read><write>0</write><move>R</move></transition>
+<transition><from>54</from><to>54</to><read>b</read><write>1</write><move>R</move></transition>
+<transition><from>54</from><to>55</to><read/><write/><move>L</move></transition>
+<transition><from>55</from><to>55</to><read>0</read><write>0</write><move>L</move></transition>
+<transition><from>55</from><to>55</to><read>1</read><write>1</write><move>L</move></transition>
+<transition><from>55</from><to>55</to><read>,</read><write>,</write><move>L</move></transition>
+<transition><from>55</from><to>55</to><read>k</read><write>k</write><move>L</move></transition>
+<transition><from>55</from><to>55</to><read>i</read><write>i</write><move>L</move></transition>
+<transition><from>55</from><to>55</to><read>j</read><write>j</write><move>L</move></transition>
+<transition><from>55</from><to>55</to><read>t</read><write>t</write><move>L</move></transition>
+<transition><from>55</from><to>55</to><read>d</read><write>d</write><move>L</move></transition>
+<transition><from>55</from><to>56</to><read/><write/><move>R</move></transition>
+<transition><from>56</from><to>56</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>56</from><to>56</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>56</from><to>56</to><read>,</read><write>,</write><move>R</move></transition>
+<transition><from>56</from><to>56</to><read>d</read><write>d</write><move>R</move></transition>
+<transition><from>56</from><to>56</to><read>i</read><write>i</write><move>R</move></transition>
+<transition><from>56</from><to>56</to><read>t</read><write>t</write><move>R</move></transition>
+<transition><from>56</from><to>57</to><read>j</read><write>t</write><move>R</move></transition>
+<transition><from>57</from><to>57</to><read>0</read><write>0</write><move>R</move></transition>
+<transition><from>57</from><to>57</to><read>1</read><write>1</write><move>R</move></transition>
+<transition><from>57</from><to>57</to><read>,</read><write>,</write><move>R</move></transition>
+<transition><from>57</from><to>36</to><read>k</read><write>j</write><move>L</move></transition>
+<transition><from>57</from><to>58</to><read/><write/><move>L</move></transition>
+<transition><from>58</from><to>58</to><read>0</read><write>0</write><move>L</move></transition>
+<transition><from>58</from><to>58</to><read>1</read><write>1</write><move>L</move></transition>
+<transition><from>58</from><to>58</to><read>,</read><write>,</write><move>L</move></transition>
+<transition><from>58</from><to>58</to><read>d</read><write>d</write><move>L</move></transition>
+<transition><from>58</from><to>58</to><read>t</read><write>k</write><move>L</move></transition>
+<transition><from>58</from><to>58</to><read>i</read><write>d</write><move>L</move></transition>
+<transition><from>58</from><to>34</to><read/><write/><move>R</move></transition>
+</automaton>
+</structure>

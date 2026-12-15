@@ -1,0 +1,75 @@
+
+[
+    {
+        "input": "1010#+11#-101#-1111",
+        "status": "ACCEPT",
+        "output": "1000",
+        "purpose": "Luồng giao dịch đầy đủ"
+    },
+    {
+        "input": "0",
+        "status": "ACCEPT",
+        "output": "0",
+        "purpose": "Không có giao dịch"
+    },
+    {
+        "input": "0010",
+        "status": "ACCEPT",
+        "output": "10",
+        "purpose": "Số dư có số 0 ở đầu"
+    },
+    {
+        "input": "111#+1",
+        "status": "ACCEPT",
+        "output": "1000",
+        "purpose": "Kết quả phát sinh thêm bit"
+    },
+    {
+        "input": "1000#-1",
+        "status": "ACCEPT",
+        "output": "111",
+        "purpose": "Mượn liên tiếp"
+    },
+    {
+        "input": "101#-101",
+        "status": "ACCEPT",
+        "output": "0",
+        "purpose": "Rút hết số dư"
+    },
+    {
+        "input": "11#-100",
+        "status": "ACCEPT",
+        "output": "11",
+        "purpose": "Rút quá số dư"
+    },
+    {
+        "input": "0#-1#+1",
+        "status": "ACCEPT",
+        "output": "1",
+        "purpose": "Bỏ qua giao dịch rồi tiếp tục"
+    },
+    {
+        "input": "",
+        "status": "REJECT",
+        "output": null,
+        "purpose": "Input rỗng"
+    },
+    {
+        "input": "101#",
+        "status": "REJECT",
+        "output": null,
+        "purpose": "Thiếu giao dịch"
+    },
+    {
+        "input": "101#+",
+        "status": "REJECT",
+        "output": null,
+        "purpose": "Thiếu số tiền"
+    },
+    {
+        "input": "101+1",
+        "status": "REJECT",
+        "output": null,
+        "purpose": "Thiếu dấu #"
+    }
+]
