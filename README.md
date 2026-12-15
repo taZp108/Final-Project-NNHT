@@ -1,29 +1,30 @@
 # Turing Machine Simulator
 
-## Cau truc
+## C?u tr?c
 
-- `run.py`, `gui.py`: khoi chay va giao dien chinh.
-- `turing/`: loi mo phong, doc JFF, reference, batch va thong ke.
-- `ui/`: giao dien so do trang thai va Batch Test.
-- `tools/`: bang chuyen va cong cu sinh file JFF.
-- `machines/`: cac may Turing va log mau.
-- `data/`: du lieu input, benchmark va ket qua mau.
-- `tests/`: kiem thu va du lieu ca mau.
+- `run.py`, `gui.py`: kh?i ch?y v? giao di?n ch?nh.
+- `turing/`: l?i m? ph?ng, ??c JFF, reference, batch v? th?ng k?.
+- `ui/`: giao di?n s? ?? tr?ng th?i v? Batch Test.
+- `tools/`: b?ng chuy?n v? c?ng c? sinh file JFF.
+- `machines/`: c?c m?y Turing v? log m?u.
+- `data/`: d? li?u input, benchmark v? k?t qu? m?u.
+- `tests/`: ki?m th? v? d? li?u ca m?u.
 
-## Chay tu source
+## Ch?y t? source
 
-Can Python 3.10 tro len co Tkinter. Tai thu muc source, chay:
+C?n Python 3.10 tr? l?n c? Tkinter. T?i th? m?c source, ch?y:
 
-"python run.py"
+```powershell
+python run.py
+```
 
-## Build file EXE tren Windows
+## Build file EXE tr?n Windows
 
-Can Python 3.10 tro len. Tai thu muc source, chay:
+C?n Python 3.10 tr? l?n. T?i th? m?c source, ch?y:
 
+```powershell
+python -m pip install -r requirements-build.txt
+pyinstaller --noconfirm TuringMachineSimulator.spec
+```
 
-"python -m pip install -r requirements-build.txt"
-
-"pyinstaller --noconfirm TuringMachineSimulator.spec"
-
-
-File chay duoc tao tai "dist/TuringMachineSimulator.exe". EXE dong goi Python, Tkinter cung noi dung "machines/", "tests/" va "data/", khong can cai Python.
+File ch?y ???c t?o t?i `dist/TuringMachineSimulator.exe`. EXE ??ng g?i Python, Tkinter c?ng n?i dung `machines/`, `tests/` v? `data/`; m?y ??ch kh?ng c?n c?i Python.
