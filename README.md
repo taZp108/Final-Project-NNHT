@@ -1,30 +1,27 @@
 # Turing Machine Simulator
 
-## C?u tr?c
+## Cấu trúc
 
-- `run.py`, `gui.py`: kh?i ch?y v? giao di?n ch?nh.
-- `turing/`: l?i m? ph?ng, ??c JFF, reference, batch v? th?ng k?.
-- `ui/`: giao di?n s? ?? tr?ng th?i v? Batch Test.
-- `tools/`: b?ng chuy?n v? c?ng c? sinh file JFF.
-- `machines/`: c?c m?y Turing v? log m?u.
-- `data/`: d? li?u input, benchmark v? k?t qu? m?u.
-- `tests/`: ki?m th? v? d? li?u ca m?u.
+- `run.py`, `gui.py`: khởi chạy và giao diện chính.
+- `turing/`: lõi mô phỏng, đọc JFF, reference, batch và thống kê.
+- `ui/`: giao diện sơ đồ trạng thái và Batch Test.
+- `tools/`: bảng chuyển và công cụ sinh file JFF.
+- `machines/`: các máy Turing và log mẫu.
+- `data/`: dữ liệu input, benchmark và kết quả mẫu.
+- `tests/`: kiểm thử và dữ liệu ca mẫu.
 
-## Ch?y t? source
+## Chạy từ source
 
-C?n Python 3.10 tr? l?n c? Tkinter. T?i th? m?c source, ch?y:
+Cần Python 3.10 trở lên có Tkinter. Tải thư mục source, chạy:
 
-```powershell
-python run.py
-```
+"python run.py"
 
-## Build file EXE tr?n Windows
+## Build file EXE tren Windows
 
-C?n Python 3.10 tr? l?n. T?i th? m?c source, ch?y:
+Cần Python 3.10 trở lên. Tải thư mục source, chạy:
 
-```powershell
-python -m pip install -r requirements-build.txt
-pyinstaller --noconfirm TuringMachineSimulator.spec
-```
+"python -m pip install -r requirements-build.txt"
 
-File ch?y ???c t?o t?i `dist/TuringMachineSimulator.exe`. EXE ??ng g?i Python, Tkinter c?ng n?i dung `machines/`, `tests/` v? `data/`; m?y ??ch kh?ng c?n c?i Python.
+"pyinstaller --noconfirm TuringMachineSimulator.spec"
+
+File chạy được tạo tại "dist/TuringMachineSimulator.exe". EXE đóng gói Python, Tkinter cùng nội dung "machines/", "tests/" va "data/", không cần cài Python.
